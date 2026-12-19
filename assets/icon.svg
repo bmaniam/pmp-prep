@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1e40af"/>
+      <stop offset="100%" stop-color="#4f46e5"/>
+    </linearGradient>
+  </defs>
+  <rect width="192" height="192" rx="40" fill="url(#bg)"/>
+  <path d="M96 36 L146 62 L146 112 C146 138 124 156 96 164 C68 156 46 138 46 112 L46 62 Z" fill="rgba(255,255,255,0.14)" stroke="rgba(255,255,255,0.35)" stroke-width="3"/>
+  <text x="96" y="102" font-family="system-ui, -apple-system, sans-serif" font-size="38" font-weight="800" fill="#ffffff" text-anchor="middle" letter-spacing="1">PMP</text>
+  <rect x="64" y="114" width="64" height="6" rx="3" fill="#38bdf8"/>
+  <circle cx="76" cy="134" r="4" fill="#93c5fd"/>
+  <circle cx="96" cy="134" r="4" fill="#38bdf8"/>
+  <circle cx="116" cy="134" r="4" fill="#ffffff"/>
+</svg>
