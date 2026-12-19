@@ -112,9 +112,10 @@ export function listenForCommand({ onStart, onTranscript, onCommand, onEnd } = {
 
 export function parseSpokenCommand(text) {
   const s = String(text || '').toLowerCase();
-  if (/\b(repeat|again|re-read|say again)\b/.test(s)) return { type: 'repeat' };
+  if (/\b(stop|pause|quiet|exit|end session|quit)\b/.test(s)) return { type: 'stop' };
+  if (/\b(score|status|progress|how am i doing)\b/.test(s)) return { type: 'score' };
+  if (/\b(repeat|again|re-read|reread|say again|one more time|read again)\b/.test(s)) return { type: 'repeat' };
   if (/\b(next|skip|pass)\b/.test(s)) return { type: 'next' };
-  if (/\b(stop|pause|quiet|exit)\b/.test(s)) return { type: 'stop' };
   if (/\b(explain|answer|reveal|show)\b/.test(s)) return { type: 'reveal' };
   if (/\b(option\s*a|letter\s*a|\balpha\b|\bfirst\b|\b1st\b|\bone\b|\ba\b)\b/.test(s)) return { type: 'answer', index: 0 };
   if (/\b(option\s*b|letter\s*b|\bbravo\b|\bsecond\b|\b2nd\b|\btwo\b|\bbe\b|\bb\b)\b/.test(s)) return { type: 'answer', index: 1 };

@@ -46,7 +46,16 @@ const state = {
     queue: [],
     selected: null,
     transcript: '',
-    autoTimer: null
+    autoTimer: null,
+    autoAdvance: true,
+    retries: 0,
+    sessionAnswered: 0,
+    sessionCorrect: 0,
+    sessionByDomain: {
+      People: { correct: 0, total: 0 },
+      Process: { correct: 0, total: 0 },
+      Business: { correct: 0, total: 0 }
+    }
   }
 };
 
@@ -861,14 +870,40 @@ function ensureDriveQueue() {
   }
 }
 
-function stopDriveSession() {
+function saveDriveSessionToHistory() {
+  if (!state.drive.sessionAnswered) return;
+  const total = state.drive.sessionAnswered;
+  const correct = state.drive.sessionCorrect;
+  recordExamResult({
+    domain: `${state.drive.domain} (Drive Mode)`,
+    mode: 'drive',
+    correct,
+    total,
+    pct: total ? Math.round((correct / total) * 100) : 0,
+    byDomain: state.drive.sessionByDomain
+  });
+  state.drive.sessionAnswered = 0;
+  state.drive.sessionCorrect = 0;
+  state.drive.sessionByDomain = {
+    People: { correct: 0, total: 0 },
+    Process: { correct: 0, total: 0 },
+    Business: { correct: 0, total: 0 }
+  };
+}
+
+function stopDriveSession({ save = false } = {}) {
   state.drive.running = false;
   state.drive.phase = 'idle';
+  state.drive.retries = 0;
   if (state.drive.autoTimer) {
     clearTimeout(state.drive.autoTimer);
     state.drive.autoTimer = null;
   }
   stopAllAudio();
+  if (save) {
+    saveDriveSessionToHistory();
+    toast('Drive Mode session saved to Analytics!', 'success');
+  }
 }
 
 async function runDriveQuestion() {
@@ -878,6 +913,7 @@ async function runDriveQuestion() {
   state.drive.running = true;
   state.drive.selected = null;
   state.drive.transcript = '';
+  state.drive.retries = 0;
   state.drive.phase = 'speaking';
   if (state.drive.autoTimer) { clearTimeout(state.drive.autoTimer); state.drive.autoTimer = null; }
 
@@ -885,7 +921,7 @@ async function runDriveQuestion() {
     title: `PMP Q${(state.drive.index % state.drive.queue.length) + 1}: ${q.topic}`,
     subtitle: `${q.domain} Domain • Bluetooth Drive Mode`,
     onPlayPause: () => {
-      if (state.drive.running) { stopDriveSession(); render(); }
+      if (state.drive.running) { stopDriveSession({ save: true }); render(); }
       else { runDriveQuestion(); }
     },
     onPrev: () => runDriveQuestion(),
@@ -895,15 +931,15 @@ async function runDriveQuestion() {
   if (state.view === 'drive') render();
 
   const settings = getSettings();
-  const speechBody = `Question ${(state.drive.index % state.drive.queue.length) + 1}, ${q.domain} domain. ${q.stem}. `
+  const speechBody = `Question ${state.drive.sessionAnswered + 1}. ${q.stem}. `
     + q.options.map((o, i) => `${LETTERS[i]}. ${o}.`).join(' ')
-    + (settings.autoListen && isVoiceRecognitionSupported() ? ' Say A, B, C, or D.' : '');
+    + (isVoiceRecognitionSupported() ? ' Say A, B, C, D, or Repeat.' : '');
 
   await speakText(speechBody, { rate: settings.speechRate });
 
   if (!state.drive.running) return;
 
-  if (settings.autoListen && isVoiceRecognitionSupported()) {
+  if (isVoiceRecognitionSupported()) {
     startDriveListen();
   } else {
     state.drive.phase = 'idle';
@@ -922,15 +958,50 @@ function startDriveListen() {
       state.drive.transcript = t;
       if (state.view === 'drive') render();
     },
-    onCommand: (cmd) => {
-      if (cmd.type === 'answer') revealDriveAnswer(cmd.index);
-      else if (cmd.type === 'repeat') runDriveQuestion();
-      else if (cmd.type === 'next') nextDriveQuestion();
-      else if (cmd.type === 'reveal') revealDriveAnswer(null);
-      else if (cmd.type === 'stop') { stopDriveSession(); render(); }
+    onCommand: async (cmd) => {
+      if (cmd.type === 'answer') {
+        revealDriveAnswer(cmd.index);
+      } else if (cmd.type === 'repeat') {
+        runDriveQuestion();
+      } else if (cmd.type === 'next') {
+        nextDriveQuestion();
+      } else if (cmd.type === 'reveal') {
+        revealDriveAnswer(null);
+      } else if (cmd.type === 'score') {
+        const a = state.drive.sessionAnswered;
+        const c = state.drive.sessionCorrect;
+        const pct = a ? Math.round((c / a) * 100) : 0;
+        await speakText(
+          a ? `You have answered ${a} question${a === 1 ? '' : 's'}, with ${c} correct, ${pct} percent. Say A, B, C, D, or Repeat.`
+            : 'No answers saved yet in this drive session. Say A, B, C, D, or Repeat.',
+          { rate: getSettings().speechRate }
+        );
+        if (state.drive.running) startDriveListen();
+      } else if (cmd.type === 'stop') {
+        const a = state.drive.sessionAnswered;
+        const c = state.drive.sessionCorrect;
+        stopDriveSession({ save: true });
+        render();
+        if (a) {
+          speakText(`Session saved. You got ${c} out of ${a} correct. Drive safely!`, { rate: getSettings().speechRate });
+        }
+      }
     },
-    onEnd: (reason) => {
-      if (reason !== 'handled' && state.drive.running && state.drive.phase === 'listening') {
+    onEnd: async (reason) => {
+      if (reason === 'handled' || !state.drive.running || state.drive.phase !== 'listening') return;
+      if (reason === 'not-allowed' || reason === 'service-not-allowed') {
+        state.drive.phase = 'idle';
+        toast('Microphone permission denied. Tap Voice Answer or allow mic access.', 'error');
+        if (state.view === 'drive') render();
+        return;
+      }
+      if (state.drive.retries < 2) {
+        state.drive.retries += 1;
+        state.drive.phase = 'speaking';
+        if (state.view === 'drive') render();
+        await speakText("Didn't catch that. Say A, B, C, D, Repeat, or Next.", { rate: getSettings().speechRate });
+        if (state.drive.running) startDriveListen();
+      } else {
         state.drive.phase = 'idle';
         if (state.view === 'drive') render();
       }
@@ -944,22 +1015,39 @@ async function revealDriveAnswer(pickedIndex) {
   const q = state.drive.queue[state.drive.index % state.drive.queue.length];
   state.drive.selected = pickedIndex;
   state.drive.phase = 'revealed';
-  if (state.view === 'drive') render();
 
   let prefix = '';
   if (pickedIndex === null) {
     prefix = `The correct answer is ${LETTERS[q.answer]}. `;
-  } else if (pickedIndex === q.answer) {
-    prefix = `Correct! ${LETTERS[q.answer]} is right. `;
-    markQuestionsSeen([q.id]);
-    updateMissedStatus([q.id], []);
   } else {
-    prefix = `Not quite. You said ${LETTERS[pickedIndex]}, but the correct answer is ${LETTERS[q.answer]}. `;
+    state.drive.sessionAnswered += 1;
+    if (state.drive.sessionByDomain[q.domain]) {
+      state.drive.sessionByDomain[q.domain].total += 1;
+    }
     markQuestionsSeen([q.id]);
-    updateMissedStatus([], [q.id]);
+    if (pickedIndex === q.answer) {
+      state.drive.sessionCorrect += 1;
+      if (state.drive.sessionByDomain[q.domain]) {
+        state.drive.sessionByDomain[q.domain].correct += 1;
+      }
+      updateMissedStatus([q.id], []);
+      prefix = `Answer ${LETTERS[pickedIndex]} saved. Correct! `;
+    } else {
+      updateMissedStatus([], [q.id]);
+      prefix = `Answer ${LETTERS[pickedIndex]} saved. Incorrect. The correct answer is ${LETTERS[q.answer]}. `;
+    }
   }
 
+  if (state.view === 'drive') render();
+
   await speakText(`${prefix}${q.explanation}`, { rate: getSettings().speechRate });
+
+  // Continuous eyes-free loop: automatically move to next question!
+  if (state.drive.running && state.drive.autoAdvance) {
+    state.drive.autoTimer = setTimeout(() => {
+      if (state.drive.running) nextDriveQuestion();
+    }, 1200);
+  }
 }
 
 function nextDriveQuestion() {
@@ -1012,7 +1100,8 @@ function renderDriveMode(root) {
           <span class="pulse-dot ${state.drive.phase === 'speaking' ? 'speaking' : state.drive.phase === 'listening' ? 'listening' : ''}"></span>
           <span>${statusText}</span>
         </div>
-        <div style="display:flex;gap:8px;align-items:center">
+        <div style="display:flex;gap:8px;align-items:center;flex-wrap:wrap">
+          <span class="badge badge-business">Score: ${state.drive.sessionCorrect}/${state.drive.sessionAnswered}</span>
           <span class="badge badge-neutral">Q${(state.drive.index % state.drive.queue.length) + 1} / ${state.drive.queue.length}</span>
           ${domainBadge(q.domain)}
         </div>
@@ -1055,11 +1144,11 @@ function renderDriveMode(root) {
         </button>
       </div>
 
-      ${state.drive.running ? `<button class="drive-btn-huge stop" id="drv-stop" style="width:100%;margin-top:12px;min-height:58px;flex-direction:row"><span class="emoji">⏹️</span><span>Stop Drive Audio</span></button>` : ''}
+      ${state.drive.running ? `<button class="drive-btn-huge stop" id="drv-stop" style="width:100%;margin-top:12px;min-height:58px;flex-direction:row"><span class="emoji">⏹️</span><span>Stop &amp; Save Session</span></button>` : ''}
 
       <div class="drive-transcript">
         <strong>Voice / Status Log:</strong>
-        ${state.drive.transcript ? `Heard: "${escapeHtml(state.drive.transcript)}"` : 'Say "A", "B", "C", "D", "Repeat", "Explain", or "Next".'}
+        ${state.drive.transcript ? `Heard: "${escapeHtml(state.drive.transcript)}"` : 'Say "A", "B", "C", "D", "Repeat", "Score", "Next", or "Stop". Answers save automatically and advance to the next question.'}
       </div>
     </div>
 
@@ -1085,7 +1174,7 @@ function renderDriveMode(root) {
   });
   document.getElementById('drv-reveal').addEventListener('click', () => revealDriveAnswer(null));
   document.getElementById('drv-next').addEventListener('click', () => nextDriveQuestion());
-  document.getElementById('drv-stop')?.addEventListener('click', () => { stopDriveSession(); render(); });
+  document.getElementById('drv-stop')?.addEventListener('click', () => { stopDriveSession({ save: true }); render(); });
 
   root.querySelectorAll('[data-dopt]').forEach((btn) => {
     btn.addEventListener('click', () => revealDriveAnswer(Number(btn.dataset.dopt)));
