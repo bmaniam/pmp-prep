@@ -1514,6 +1514,19 @@ function renderResourcesTab(body, root) {
            + renderGroup('Questions', '❓', qItems, unlocked ? 'No question files uploaded yet. Drag & drop files into the Questions box above.' : 'No question files uploaded yet.');
     })()}
 
+    <h3 style="margin:14px 0 10px">🌐 Free External Practice Resources</h3>
+    <div class="list-stack" style="margin-bottom:14px">
+      <div class="list-row">
+        <div style="flex:1;min-width:220px">
+          <div>🔗 <span class="badge badge-business">Free</span> <strong>Oliver F. Lehmann — Free PMP Practice Questions</strong></div>
+          <div class="list-row-meta">Online self-assessment test and free downloadable PDF question sets by Oliver F. Lehmann (Project Business Training) • oliverlehmann.com</div>
+        </div>
+        <div class="row-actions">
+          <a class="btn btn-primary btn-sm" href="https://oliverlehmann.com/free/free-pmp-practice-questions/" target="_blank" rel="noopener noreferrer">Open Site ↗</a>
+        </div>
+      </div>
+    </div>
+
     <div class="callout callout-warning" style="margin-top:16px">
       <strong>Storage note for sharing:</strong> Right now uploaded files are stored locally inside this browser (IndexedDB), which supports large PDFs and images offline with zero API setup. If you later host this app online and want every friend to automatically see the exact same uploaded PDFs on their own phones, we can connect a shared cloud bucket (like Firebase Storage) in Phase 2.
     </div>
