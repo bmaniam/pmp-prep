@@ -1,4 +1,4 @@
-const CACHE_NAME = 'pmp-prep-v8';
+const CACHE_NAME = 'pmp-prep-v9';
 const ASSETS = [
   './',
   './index.html',
