@@ -1,1 +1,842 @@
-[]
+[
+  {
+    "id": "q-orig-001",
+    "domain": "People",
+    "topic": "Team Agreements",
+    "stem": "A newly formed cross-functional team is kicking off an agile product launch. During Sprint 0, members argue over response times for code reviews and daily meeting hours across two time zones. What should the project manager facilitate FIRST?",
+    "options": [
+      "Issue a mandatory working-hours policy approved by the project sponsor.",
+      "Co-create a team charter (working agreements) defining communication norms and review SLAs.",
+      "Split the team into two independent silos so each time zone works alone.",
+      "Delay Sprint 1 until HR resolves the scheduling conflict."
+    ],
+    "answer": 1,
+    "explanation": "A team charter (team agreement) created collaboratively by the team establishes shared working norms, communication expectations, and accountability from the start."
+  },
+  {
+    "id": "q-orig-002",
+    "domain": "People",
+    "topic": "Conflict Management",
+    "stem": "Midway through a hospital IT upgrade, the lead architect and the security analyst openly disagree during a steering review over encryption trade-offs. Which conflict-resolution technique gives the best long-term outcome?",
+    "options": [
+      "Forcing the architect's design to protect the release date.",
+      "Smoothing over the disagreement and deferring security reviews to post-launch.",
+      "Collaborating in a facilitated working session to explore requirements and agree on a mutually acceptable design.",
+      "Withdrawing from the dispute and letting the vendor choose."
+    ],
+    "answer": 2,
+    "explanation": "Collaborating / problem-solving seeks a win-win outcome that addresses both parties' underlying concerns and creates durable consensus."
+  },
+  {
+    "id": "q-orig-003",
+    "domain": "People",
+    "topic": "Tuckman's Ladder",
+    "stem": "After three sprints of friction and debates over technical standards, your team has stopped interrupting each other, shares feedback respectfully, and begins agreeing on shared practices. Which stage of Tuckman's ladder is the team currently in?",
+    "options": [
+      "Forming",
+      "Storming",
+      "Norming",
+      "Performing"
+    ],
+    "answer": 2,
+    "explanation": "In the Norming stage, team members begin to trust one another, adjust their behaviors to support the group, and align around shared working norms."
+  },
+  {
+    "id": "q-orig-004",
+    "domain": "People",
+    "topic": "Servant Leadership",
+    "stem": "During a daily standup, a developer mentions she cannot finish her story because the test environment credentials have been pending with IT operations for four days. As a servant leader, what should the project manager do?",
+    "options": [
+      "Ask the developer to work on another story and stop mentioning IT operations in standups.",
+      "Escalate directly to the CIO requesting immediate disciplinary action against IT operations.",
+      "Work with IT operations to remove the impediment while keeping the team focused on sprint work.",
+      "Move the blocked story out of the sprint immediately without informing the product owner."
+    ],
+    "answer": 2,
+    "explanation": "A core responsibility of a servant leader is removing impediments and shielding the team from organizational friction so they can stay productive."
+  },
+  {
+    "id": "q-orig-005",
+    "domain": "People",
+    "topic": "Virtual Teams",
+    "stem": "You manage a remote team spanning Singapore, Munich, and Toronto. Team morale is dropping because asynchronous chat messages are often misinterpreted as harsh. What is the best step to improve team cohesion?",
+    "options": [
+      "Replace all written chat with weekly email status digests.",
+      "Establish communication ground rules, rotate meeting times fairly, and hold brief video check-ins to build rapport.",
+      "Require all team members to relocate to headquarters for the remainder of the project.",
+      "Limit participation in retrospectives to the lead engineers only."
+    ],
+    "answer": 1,
+    "explanation": "Virtual teams thrive on clear communication norms, equitable scheduling across time zones, and occasional rich communication (video) to reduce misunderstandings."
+  },
+  {
+    "id": "q-orig-006",
+    "domain": "People",
+    "topic": "Psychological Safety",
+    "stem": "During sprint planning, junior developers rarely challenge optimistic story-point estimates proposed by a vocal senior engineer, even when tasks later slip. What should the project manager prioritize?",
+    "options": [
+      "Ask the senior engineer to estimate all backlog items privately before the meeting.",
+      "Switch to Planning Poker and actively encourage every member to share risks and dissenting views without judgment.",
+      "Remove junior developers from sprint planning to speed up the session.",
+      "Tie individual performance bonuses to hitting initial story-point estimates."
+    ],
+    "answer": 1,
+    "explanation": "Anonymous estimation techniques like Planning Poker reduce anchoring bias and foster psychological safety so quieter team members speak up."
+  },
+  {
+    "id": "q-orig-007",
+    "domain": "People",
+    "topic": "Stakeholder Engagement",
+    "stem": "An influential operations director who was initially supportive of your ERP migration suddenly stops attending steering meetings and delays sign-offs. What should you do FIRST?",
+    "options": [
+      "Remove the director from the stakeholder register to reflect reduced participation.",
+      "Meet with the director one-on-one to understand any new concerns, constraints, or competing priorities.",
+      "Send a formal escalation email copying the CEO.",
+      "Proceed with implementation without the director's sign-off to keep the schedule green."
+    ],
+    "answer": 1,
+    "explanation": "When a stakeholder's engagement shifts, direct private dialogue helps uncover the root cause so you can adjust your stakeholder engagement plan."
+  },
+  {
+    "id": "q-orig-008",
+    "domain": "People",
+    "topic": "Emotional Intelligence",
+    "stem": "A usually reliable QA engineer has missed two deadlines this month and appeared withdrawn during meetings. How should the project manager respond using emotional intelligence?",
+    "options": [
+      "Address the missed deadlines publicly at the next sprint review to create accountability.",
+      "Hold a private, empathetic conversation to listen, understand any challenges, and agree on practical support.",
+      "Reassign all critical testing tasks immediately without speaking to the engineer.",
+      "Report the performance dip directly to HR for formal evaluation."
+    ],
+    "answer": 1,
+    "explanation": "Emotional intelligence combines empathy with respectful communication; a private conversation builds trust and uncovers whether workload or personal issues are affecting performance."
+  },
+  {
+    "id": "q-orig-009",
+    "domain": "People",
+    "topic": "Knowledge Transfer",
+    "stem": "Your organization's sole database tuning specialist announces she is leaving in three weeks, right before performance testing begins. What is the BEST immediate action?",
+    "options": [
+      "Hire a permanent replacement before starting any documentation.",
+      "Ask her to pair with team members, document runbooks, and run focused knowledge-transfer sessions before departure.",
+      "Skip performance testing to save the specialist's remaining time.",
+      "Negotiate with the sponsor to delay the entire project by six months."
+    ],
+    "answer": 1,
+    "explanation": "Structured pairing, runbooks, and tacit knowledge-transfer sessions capture critical expertise while the departing member is still available."
+  },
+  {
+    "id": "q-orig-010",
+    "domain": "People",
+    "topic": "Empowerment",
+    "stem": "A high-performing self-organizing team asks whether they can reorganize their internal task assignments during a sprint to eliminate a testing bottleneck. How should you respond?",
+    "options": [
+      "Refuse because only the project manager may assign tasks to individuals.",
+      "Support the team's decision to self-organize as long as the sprint goal remains protected.",
+      "Submit a formal change request to the Change Control Board first.",
+      "Wait until the next quarterly PMO audit before allowing changes."
+    ],
+    "answer": 1,
+    "explanation": "Agile teams own how they execute work to meet the sprint goal; empowering them to adjust internal flow strengthens ownership and throughput."
+  },
+  {
+    "id": "q-orig-011",
+    "domain": "People",
+    "topic": "Power/Interest Grid",
+    "stem": "A local neighborhood association has low formal authority over your solar-farm project but high interest because construction trucks pass through their streets. How should you engage them?",
+    "options": [
+      "Monitor with minimal effort since they cannot cancel the project.",
+      "Keep them informed through regular updates on schedules, safety measures, and a contact channel for feedback.",
+      "Give them approval rights over the engineering design baseline.",
+      "Ignore them until construction finishes to avoid extra meetings."
+    ],
+    "answer": 1,
+    "explanation": "On a Power/Interest Grid, low-power / high-interest stakeholders should be 'Kept Informed' to maintain goodwill and prevent community pushback."
+  },
+  {
+    "id": "q-orig-012",
+    "domain": "People",
+    "topic": "Coaching & Mentoring",
+    "stem": "A newly promoted product owner struggles to write clear acceptance criteria, causing repeated rework late in sprints. What is the best action for the project manager?",
+    "options": [
+      "Take over writing all user stories and acceptance criteria for the rest of the project.",
+      "Coach the product owner on INVEST criteria and Definition of Ready through collaborative backlog refinement examples.",
+      "Ask the sponsor to replace the product owner immediately.",
+      "Tell developers to assume missing acceptance criteria however they prefer."
+    ],
+    "answer": 1,
+    "explanation": "Coaching and mentoring build long-term capability in the role rather than creating dependency on the project manager."
+  },
+  {
+    "id": "q-orig-013",
+    "domain": "People",
+    "topic": "Ground Rules Violation",
+    "stem": "Despite agreeing in the team charter to arrive on time for daily standups, one senior specialist is consistently 10 minutes late, disrupting the team. What should you do?",
+    "options": [
+      "Cancel the daily standup permanently.",
+      "Speak privately with the specialist to reinforce the agreed ground rule and understand whether a timing conflict exists.",
+      "Publicly reprimand the specialist in front of the sponsor.",
+      "Ignore the behavior because the specialist is a top technical performer."
+    ],
+    "answer": 1,
+    "explanation": "Respectful private feedback addresses the root cause while upholding the team's shared working agreements consistently."
+  },
+  {
+    "id": "q-orig-014",
+    "domain": "People",
+    "topic": "Recognition & Motivation",
+    "stem": "Your team just completed a demanding regulatory release on time without sacrificing quality. Budget for cash bonuses is frozen this quarter. What is the BEST way to sustain motivation?",
+    "options": [
+      "Say nothing since hitting deadlines is simply the team's job.",
+      "Give specific, meaningful recognition aligned with team values—such as public executive praise, flexible time off, or learning opportunities.",
+      "Immediately add extra scope to take advantage of the team's momentum.",
+      "Reward only the single highest-scoring developer while omitting the rest of the team."
+    ],
+    "answer": 1,
+    "explanation": "Non-monetary recognition—timely praise, autonomy, growth opportunities, and shared team celebration—strongly reinforces intrinsic motivation."
+  },
+  {
+    "id": "q-orig-015",
+    "domain": "People",
+    "topic": "Stakeholder Alignment",
+    "stem": "Two key sponsors give conflicting priorities for a hybrid mobile banking launch: one prioritizes biometric login, the other prioritizes faster onboarding. What should you do?",
+    "options": [
+      "Build both features simultaneously without updating the schedule.",
+      "Facilitate a joint alignment session using business value and risk criteria so sponsors agree on one prioritized roadmap.",
+      "Choose whichever sponsor controls a larger departmental budget.",
+      "Instruct the developers to pick the easier feature first."
+    ],
+    "answer": 1,
+    "explanation": "Aligning stakeholders through facilitated, data-backed prioritization ensures clear direction and prevents contradictory rework."
+  },
+  {
+    "id": "q-orig-016",
+    "domain": "People",
+    "topic": "Diversity & Inclusion",
+    "stem": "You are assembling a team for a global fintech platform. Several managers suggest picking only engineers who graduated from the same university to accelerate bonding. What should you advise?",
+    "options": [
+      "Follow the suggestion because homogeneous teams never experience conflict.",
+      "Advocate for a diverse, inclusive team with varied backgrounds and skills to strengthen creativity, resilience, and problem-solving.",
+      "Select candidates strictly by seniority with the company.",
+      "Exclude remote candidates so everyone shares one office."
+    ],
+    "answer": 1,
+    "explanation": "Diverse and inclusive teams bring broader perspectives, reduce groupthink, and consistently produce stronger solutions on complex projects."
+  },
+  {
+    "id": "q-orig-017",
+    "domain": "People",
+    "topic": "Training & Skill Gaps",
+    "stem": "Halfway through planning a cloud-native migration, you realize two experienced on-premise engineers lack container-orchestration skills needed for Sprint 2. What is the BEST response?",
+    "options": [
+      "Terminate both engineers and restart hiring.",
+      "Arrange targeted hands-on training and pair programming with cloud specialists to close the skill gap.",
+      "Hide the skill gap from the risk register until Sprint 4.",
+      "Drop containerization from the architecture without stakeholder input."
+    ],
+    "answer": 1,
+    "explanation": "Identifying skill gaps early and addressing them through targeted training and pairing develops team capacity without disrupting cohesion."
+  },
+  {
+    "id": "q-orig-018",
+    "domain": "People",
+    "topic": "Resource Protection",
+    "stem": "Another project manager repeatedly pulls your lead UX designer into urgent meetings for an unrelated project, slowing down your sprint deliverables. What should you do FIRST?",
+    "options": [
+      "Tell the designer to miss your daily standups instead.",
+      "Speak directly with the other project manager to clarify allocation commitments and protect your team's planned capacity.",
+      "Immediately complain to the CEO about the other project manager.",
+      "Accept the slipped deadlines silently."
+    ],
+    "answer": 1,
+    "explanation": "Shielding the team from diversions begins with collaborative peer-to-peer communication to clarify resource allocations."
+  },
+  {
+    "id": "q-orig-019",
+    "domain": "People",
+    "topic": "Active Listening",
+    "stem": "During a requirements workshop, a warehouse supervisor expresses frustration with previous software rollouts that ignored floor workflows. What technique should the project manager use FIRST?",
+    "options": [
+      "Interrupt politely to show the approved project charter.",
+      "Practice active listening—paraphrase the supervisor's concerns, validate past pain points, and invite specific workflow feedback.",
+      "Move straight to the next slide to stay within the meeting timebox.",
+      "Note the supervisor as resistant and exclude them from future pilots."
+    ],
+    "answer": 1,
+    "explanation": "Active listening builds trust, surfaces real operational risks early, and turns hesitant stakeholders into engaged collaborators."
+  },
+  {
+    "id": "q-orig-020",
+    "domain": "People",
+    "topic": "Ethics & Integrity",
+    "stem": "A vendor offers you complimentary conference tickets and hotel accommodations while their bid is still under active evaluation. What is the right action?",
+    "options": [
+      "Accept quietly since it will not change your scoring.",
+      "Politely decline the offer to avoid any conflict of interest and disclose it according to organizational policy.",
+      "Accept the tickets but decline the hotel.",
+      "Ask the vendor to give the tickets to a junior team member instead."
+    ],
+    "answer": 1,
+    "explanation": "Under the PMI Code of Ethics and Professional Conduct (Honesty and Fairness), project managers must avoid real or perceived conflicts of interest."
+  },
+  {
+    "id": "q-orig-021",
+    "domain": "People",
+    "topic": "T-Shaped Skills",
+    "stem": "Every sprint, your backend developers finish early while the single QA specialist is overwhelmed with testing, causing incomplete stories. What long-term practice helps most?",
+    "options": [
+      "Hire three more single-specialty developers.",
+      "Encourage T-shaped cross-functional skills so developers help with automated testing and backlog swarming.",
+      "Remove QA testing from the Definition of Done.",
+      "Extend the sprint length from two weeks to six weeks."
+    ],
+    "answer": 1,
+    "explanation": "Developing T-shaped skills (deep expertise in one area, broad ability in adjacent areas) reduces bottlenecks and boosts team adaptability."
+  },
+  {
+    "id": "q-orig-022",
+    "domain": "People",
+    "topic": "Negotiation",
+    "stem": "A functional manager refuses to release a critical data engineer full-time because of ongoing operational support duties. What is the BEST negotiation approach?",
+    "options": [
+      "Demand full-time allocation citing the project charter authority alone.",
+      "Collaborate to find a win-win schedule, such as dedicated morning blocks for project work or cross-training an operations backup.",
+      "Proceed without a data engineer and accept higher defect rates.",
+      "Bypass the functional manager and instruct the engineer directly."
+    ],
+    "answer": 1,
+    "explanation": "Interest-based negotiation balances both operational continuity and project milestones for a sustainable resource agreement."
+  },
+  {
+    "id": "q-orig-023",
+    "domain": "People",
+    "topic": "Communication Channels",
+    "stem": "A project team grows from 5 people to 10 people (including the project manager). How many total potential two-way communication channels exist now?",
+    "options": [
+      "20",
+      "35",
+      "45",
+      "55"
+    ],
+    "answer": 2,
+    "explanation": "Using n(n − 1) / 2: with n = 10, 10 × 9 / 2 = 45 communication channels (up from 10 when n = 5)."
+  },
+  {
+    "id": "q-orig-024",
+    "domain": "People",
+    "topic": "Shared Vision",
+    "stem": "Several contractors join your agile platform project mid-way and seem confused about why certain features are prioritized above others. What should you do?",
+    "options": [
+      "Give them only a list of Jira ticket IDs so they stay focused.",
+      "Share the product vision, charter objectives, and target customer outcomes during onboarding.",
+      "Ask them to figure out priorities after three sprints.",
+      "Exclude them from sprint reviews to save time."
+    ],
+    "answer": 1,
+    "explanation": "A clear, shared vision aligns every contributor—permanent or contract—around why the project exists and what success looks like."
+  },
+  {
+    "id": "q-orig-025",
+    "domain": "People",
+    "topic": "Feedback Delivery",
+    "stem": "A stakeholder is frustrated with a slipped prototype milestone. Which feedback approach should the project manager use when reviewing the miss with the team?",
+    "options": [
+      "Blame individual team members publicly to deter future misses.",
+      "Give balanced, fact-based feedback focused on processes and improvement actions without emotional language.",
+      "Hide the stakeholder's frustration to keep morale artificially high.",
+      "Wait until the project ends to discuss the missed milestone."
+    ],
+    "answer": 1,
+    "explanation": "Timely, objective, and constructive feedback grounded in facts drives continuous improvement without undermining psychological safety."
+  },
+  {
+    "id": "q-orig-026",
+    "domain": "Process",
+    "topic": "Methodology Tailoring",
+    "stem": "You are leading the construction of a standardized municipal water-treatment facility with fixed regulatory specs, paired with a custom operator-analytics dashboard whose requirements are evolving. Which approach fits BEST?",
+    "options": [
+      "Purely predictive for both the facility and dashboard.",
+      "Purely agile with two-week sprints for pouring concrete.",
+      "A hybrid approach: predictive for the fixed facility build and agile iterations for the analytics dashboard.",
+      "Ad-hoc execution with no defined lifecycle."
+    ],
+    "answer": 2,
+    "explanation": "Hybrid tailoring matches each component to its level of uncertainty: predictive for well-defined construction work, agile for evolving software."
+  },
+  {
+    "id": "q-orig-027",
+    "domain": "Process",
+    "topic": "Earned Value (CPI & SPI)",
+    "stem": "On a software rollout, Planned Value (PV) = $100,000, Earned Value (EV) = $80,000, and Actual Cost (AC) = $100,000. How is the project performing?",
+    "options": [
+      "Ahead of schedule and under budget.",
+      "Behind schedule (SPI = 0.80) and over budget (CPI = 0.80).",
+      "On schedule and on budget.",
+      "Ahead of schedule (SPI = 1.25) and over budget (CPI = 0.80)."
+    ],
+    "answer": 1,
+    "explanation": "SPI = EV / PV = 80,000 / 100,000 = 0.80 (behind schedule). CPI = EV / AC = 80,000 / 100,000 = 0.80 (over budget)."
+  },
+  {
+    "id": "q-orig-028",
+    "domain": "Process",
+    "topic": "Earned Value (EAC)",
+    "stem": "A predictive project has BAC = $500,000 and CPI = 0.80. Assuming current cost efficiency continues unchanged, what is the Estimate at Completion (EAC)?",
+    "options": [
+      "$400,000",
+      "$500,000",
+      "$600,000",
+      "$625,000"
+    ],
+    "answer": 3,
+    "explanation": "When future performance mirrors past CPI, EAC = BAC / CPI = $500,000 / 0.80 = $625,000."
+  },
+  {
+    "id": "q-orig-029",
+    "domain": "Process",
+    "topic": "Critical Path Method",
+    "stem": "Your schedule has two parallel paths from Start to Finish: Path A (22 days) and Path B (18 days). Task X on Path B slips by 3 days. What happens to the total project duration?",
+    "options": [
+      "The project finishes 3 days late.",
+      "The project finishes 1 day late.",
+      "The project finish date is unchanged because Path B has 4 days of total float.",
+      "The project finishes 3 days early."
+    ],
+    "answer": 2,
+    "explanation": "Path A (22 days) is the critical path. Path B has 22 − 18 = 4 days of float, so a 3-day slip consumes float without delaying completion."
+  },
+  {
+    "id": "q-orig-030",
+    "domain": "Process",
+    "topic": "Schedule Compression",
+    "stem": "Your critical path is two weeks behind schedule. You overlap the design and coding phases that were originally planned sequentially. What technique did you apply, and what is its main risk?",
+    "options": [
+      "Crashing — main risk is higher resource cost.",
+      "Fast tracking — main risk is rework and quality defects.",
+      "Resource leveling — main risk is lengthening the critical path.",
+      "Rolling wave planning — main risk is missing WBS codes."
+    ],
+    "answer": 1,
+    "explanation": "Fast tracking performs sequential critical-path activities in parallel to compress the schedule, increasing the risk of rework."
+  },
+  {
+    "id": "q-orig-031",
+    "domain": "Process",
+    "topic": "Crashing",
+    "stem": "A critical milestone must be pulled in by 10 days with minimal risk of rework, and the sponsor approves additional budget. Which technique should you evaluate FIRST?",
+    "options": [
+      "Adding skilled resources to critical-path tasks (crashing).",
+      "Fast tracking unrelated non-critical tasks.",
+      "Removing all testing activities.",
+      "Extending stakeholder review windows."
+    ],
+    "answer": 0,
+    "explanation": "Crashing adds cost/resources to critical-path activities to shorten duration with generally less rework risk than fast tracking."
+  },
+  {
+    "id": "q-orig-032",
+    "domain": "Process",
+    "topic": "Integrated Change Control",
+    "stem": "Mid-project on a predictive building renovation, the client asks directly to upgrade the lobby lighting package. What should the project manager do FIRST?",
+    "options": [
+      "Instruct the electrician to swap the fixtures immediately to delight the client.",
+      "Decline the request automatically because the baseline is frozen.",
+      "Log a formal change request and analyze its impact on scope, cost, schedule, quality, and risk before submitting to the CCB.",
+      "Add the upgrade without billing the client (gold plating)."
+    ],
+    "answer": 2,
+    "explanation": "In predictive projects, every change to baselined scope goes through formal change control: log, analyze impacts, then present for CCB/sponsor decision."
+  },
+  {
+    "id": "q-orig-033",
+    "domain": "Process",
+    "topic": "Gold Plating vs. Scope Creep",
+    "stem": "A well-meaning developer adds an unrequested dark-mode toggle to an internal finance app as a surprise bonus for the CFO. This is an example of:",
+    "options": [
+      "Progressive elaboration",
+      "Rolling wave planning",
+      "Gold plating",
+      "Fast tracking"
+    ],
+    "answer": 2,
+    "explanation": "Gold plating adds extra, unapproved features beyond agreed scope, introducing unbudgeted maintenance, testing effort, and risk."
+  },
+  {
+    "id": "q-orig-034",
+    "domain": "Process",
+    "topic": "Risk vs. Issue",
+    "stem": "Your risk register listed a 30% chance that a chip supplier might delay delivery due to port congestion. This morning the supplier confirms a two-week delay has occurred. What is this now?",
+    "options": [
+      "A residual risk",
+      "A secondary risk",
+      "An issue — move it to the issue log and execute the planned risk response.",
+      "A contingency reserve adjustment request"
+    ],
+    "answer": 2,
+    "explanation": "A risk is an uncertain future event; once it materializes, it becomes an active issue requiring entry in the issue log and action."
+  },
+  {
+    "id": "q-orig-035",
+    "domain": "Process",
+    "topic": "Risk Response Strategies",
+    "stem": "To protect against downtime from a single regional data-center outage, your team sets up automatic failover to a second cloud region. Which threat-response strategy is this?",
+    "options": [
+      "Avoid",
+      "Mitigate",
+      "Transfer",
+      "Escalate"
+    ],
+    "answer": 1,
+    "explanation": "Mitigation reduces the probability or impact of a threat (here, failover dramatically lowers outage impact)."
+  },
+  {
+    "id": "q-orig-036",
+    "domain": "Process",
+    "topic": "Positive Risks (Opportunities)",
+    "stem": "A vendor informs you that early bulk ordering could reduce hardware costs by 20%. Your team reserves extra warehouse space and orders early to guarantee the discount. Which strategy is this?",
+    "options": [
+      "Exploit",
+      "Share",
+      "Mitigate",
+      "Accept"
+    ],
+    "answer": 0,
+    "explanation": "Exploit ensures a positive risk (opportunity) definitely happens by removing uncertainty."
+  },
+  {
+    "id": "q-orig-037",
+    "domain": "Process",
+    "topic": "Rolling Wave Planning",
+    "stem": "You are planning an 18-month AI research platform where long-term requirements remain uncertain. Which planning technique works BEST?",
+    "options": [
+      "Detail every task for all 18 months upfront before starting work.",
+      "Use rolling wave planning: plan near-term work in detail and keep distant phases at a high level.",
+      "Skip planning entirely and begin coding without a backlog.",
+      "Copy a fixed construction WBS from the PMO archive."
+    ],
+    "answer": 1,
+    "explanation": "Rolling wave planning iteratively details work close to execution while keeping future work high level until uncertainty decreases."
+  },
+  {
+    "id": "q-orig-038",
+    "domain": "Process",
+    "topic": "Quality Tools (Pareto)",
+    "stem": "Defect tracking shows 78% of customer-reported bugs come from just 2 out of 12 application modules. Which chart best highlights this 'vital few' distribution to prioritize fixes?",
+    "options": [
+      "Scatter diagram",
+      "Pareto chart",
+      "Control chart",
+      "Network diagram"
+    ],
+    "answer": 1,
+    "explanation": "A Pareto chart applies the 80/20 rule to rank defect categories by frequency so teams focus effort on the biggest contributors first."
+  },
+  {
+    "id": "q-orig-039",
+    "domain": "Process",
+    "topic": "Quality Tools (Root Cause)",
+    "stem": "After a series of assembly-line paint defects, the quality team wants to brainstorm potential causes grouped by materials, machines, methods, and people. Which tool should they use?",
+    "options": [
+      "Fishbone (Ishikawa / cause-and-effect) diagram",
+      "Burnup chart",
+      "Gantt chart",
+      "RACI matrix"
+    ],
+    "answer": 0,
+    "explanation": "A cause-and-effect (fishbone/Ishikawa) diagram structures root-cause brainstorming across major causal categories."
+  },
+  {
+    "id": "q-orig-040",
+    "domain": "Process",
+    "topic": "Cost of Quality",
+    "stem": "Investing in automated unit tests, code reviews, and developer training before defects escape to production falls under which category of Cost of Quality?",
+    "options": [
+      "Internal failure costs",
+      "External failure costs",
+      "Cost of conformance (prevention and appraisal)",
+      "Sunk costs"
+    ],
+    "answer": 2,
+    "explanation": "Prevention (training, standards) and appraisal (testing, inspections) are Cost of Conformance investments that reduce far costlier failure rework."
+  },
+  {
+    "id": "q-orig-041",
+    "domain": "Process",
+    "topic": "Procurement Contracts",
+    "stem": "Your company has well-defined specifications for a standard office cabling installation and wants maximum cost predictability with minimal buyer risk. Which contract type fits BEST?",
+    "options": [
+      "Cost-Plus-Fixed-Fee (CPFF)",
+      "Time and Materials (T&M)",
+      "Firm Fixed Price (FFP)",
+      "Cost-Plus-Percentage-of-Cost (CPPC)"
+    ],
+    "answer": 2,
+    "explanation": "FFP places cost-overrun risk on the seller and suits clearly defined, stable scopes."
+  },
+  {
+    "id": "q-orig-042",
+    "domain": "Process",
+    "topic": "Agile Contracts",
+    "stem": "You are hiring an external agile team for an exploratory R&D app where scope evolves every sprint. Which contracting approach best aligns buyer and vendor incentives?",
+    "options": [
+      "Fixed-scope, fixed-price contract penalizing any backlog changes.",
+      "A collaborative, capped Time-and-Materials or shared risk-reward contract focused on iterative value.",
+      "No written agreement at all.",
+      "Cost-Plus-Percentage-of-Cost with no ceiling."
+    ],
+    "answer": 1,
+    "explanation": "Adaptive projects benefit from flexible, transparent contracts (such as capped T&M or shared risk-reward) that welcome evolving priorities."
+  },
+  {
+    "id": "q-orig-043",
+    "domain": "Process",
+    "topic": "Reserves",
+    "stem": "During execution, an unforeseen global semiconductor shortage triples chip prices—a 'known-unknown' was NOT identified in the risk register. Which reserve funds this response?",
+    "options": [
+      "Contingency reserve (included in cost baseline)",
+      "Management reserve (part of total project budget, outside cost baseline)",
+      "Vendor retainage fund",
+      "Quality appraisal budget"
+    ],
+    "answer": 1,
+    "explanation": "Contingency reserves address identified 'known-unknowns'; management reserves cover unforeseen 'unknown-unknowns' and typically require sponsor approval."
+  },
+  {
+    "id": "q-orig-044",
+    "domain": "Process",
+    "topic": "Kanban & WIP Limits",
+    "stem": "A continuous-support engineering team using Kanban has 14 tickets stuck in 'In Progress' and slow cycle times. What should the team do FIRST?",
+    "options": [
+      "Convert immediately to four-week Scrum sprints.",
+      "Set and enforce Work-in-Progress (WIP) limits to finish started items before pulling new work.",
+      "Stop tracking ticket status on the board.",
+      "Hire twice as many support engineers without adjusting flow."
+    ],
+    "answer": 1,
+    "explanation": "Limiting WIP reduces multitasking/context switching, exposes bottlenecks, and directly shortens cycle time."
+  },
+  {
+    "id": "q-orig-045",
+    "domain": "Process",
+    "topic": "Sprint Review vs. Retrospective",
+    "stem": "At the end of a sprint, the team wants to gather customer feedback on the working software increment. Which Scrum event is designed for this?",
+    "options": [
+      "Sprint Retrospective",
+      "Sprint Review",
+      "Daily Scrum",
+      "Backlog Refinement"
+    ],
+    "answer": 1,
+    "explanation": "The Sprint Review inspects the completed product increment with stakeholders; the Sprint Retrospective inspects the team's own process."
+  },
+  {
+    "id": "q-orig-046",
+    "domain": "Process",
+    "topic": "Definition of Done",
+    "stem": "Your team marks user stories 'Complete' in Jira, but the release engineer keeps rejecting them for missing security scans and documentation. What is missing?",
+    "options": [
+      "A larger product backlog",
+      "A shared, explicit Definition of Done (DoD) enforced for every increment.",
+      "A formal Change Control Board meeting.",
+      "A Work Breakdown Structure dictionary."
+    ],
+    "answer": 1,
+    "explanation": "A clear Definition of Done sets shared quality and completeness criteria (including security scans and docs) before work can be marked done."
+  },
+  {
+    "id": "q-orig-047",
+    "domain": "Process",
+    "topic": "Backlog Refinement",
+    "stem": "Sprint planning regularly runs two hours over schedule because user stories lack estimates and clarity. Which ongoing practice prevents this?",
+    "options": [
+      "Skip sprint planning and pull tickets ad hoc.",
+      "Regular backlog refinement sessions to clarify, split, and size upcoming stories ahead of planning.",
+      "Double the sprint planning duration indefinitely.",
+      "Ask the PMO to estimate stories without the delivery team."
+    ],
+    "answer": 1,
+    "explanation": "Ongoing backlog refinement ensures top-priority stories meet the Definition of Ready before sprint planning begins."
+  },
+  {
+    "id": "q-orig-048",
+    "domain": "Process",
+    "topic": "Velocity & Forecasting",
+    "stem": "An agile team has completed an average of 30 story points per two-week sprint over the last four sprints, and 150 story points remain in the release backlog. Roughly how long until release?",
+    "options": [
+      "3 sprints (6 weeks)",
+      "5 sprints (10 weeks)",
+      "7 sprints (14 weeks)",
+      "10 sprints (20 weeks)"
+    ],
+    "answer": 1,
+    "explanation": "Remaining points divided by average velocity: 150 / 30 = 5 sprints (10 weeks), assuming scope and velocity stay roughly stable."
+  },
+  {
+    "id": "q-orig-049",
+    "domain": "Process",
+    "topic": "Scope Validation",
+    "stem": "Which process ensures completed deliverables are formally inspected and accepted by the customer or sponsor?",
+    "options": [
+      "Control Quality",
+      "Validate Scope",
+      "Define Scope",
+      "Plan Scope Management"
+    ],
+    "answer": 1,
+    "explanation": "Control Quality checks correctness internally; Validate Scope secures formal customer/sponsor acceptance of verified deliverables."
+  },
+  {
+    "id": "q-orig-050",
+    "domain": "Process",
+    "topic": "Communication Types",
+    "stem": "You publish a 12-page monthly compliance report to an internal SharePoint portal and notify stakeholders that it is available to read anytime. What communication method is this?",
+    "options": [
+      "Push communication",
+      "Pull communication",
+      "Interactive communication",
+      "Osmotic communication"
+    ],
+    "answer": 1,
+    "explanation": "Pull communication stores large or reference materials in a central repository for recipients to access at their own convenience."
+  },
+  {
+    "id": "q-orig-051",
+    "domain": "Process",
+    "topic": "PERT Three-Point Estimate",
+    "stem": "A task has Optimistic = 4 days, Most Likely = 6 days, and Pessimistic = 14 days. What is the Beta (PERT) expected duration?",
+    "options": [
+      "6 days",
+      "7 days",
+      "8 days",
+      "9 days"
+    ],
+    "answer": 1,
+    "explanation": "PERT Beta formula: (O + 4M + P) / 6 = (4 + 24 + 14) / 6 = 42 / 6 = 7 days."
+  },
+  {
+    "id": "q-orig-052",
+    "domain": "Process",
+    "topic": "Project Closure",
+    "stem": "All deliverables have passed customer acceptance testing and gone live. What should the project manager do before releasing the final team members?",
+    "options": [
+      "Delete all working notes to free storage.",
+      "Complete formal sign-off, finalize contract closures, archive lessons learned, and confirm transition to operations.",
+      "Begin the next project immediately with no closeout.",
+      "Transfer open project risks quietly into the next project's backlog."
+    ],
+    "answer": 1,
+    "explanation": "Proper closure validates operational handover, settles contracts, obtains formal sign-off, and captures lessons learned in organizational assets."
+  },
+  {
+    "id": "q-orig-053",
+    "domain": "Process",
+    "topic": "WBS & 100% Rule",
+    "stem": "What does the '100% Rule' mean when building a Work Breakdown Structure (WBS)?",
+    "options": [
+      "Every team member must be allocated 100% to a single task.",
+      "The WBS must capture 100% of the work defined by the project scope—including project management work—and nothing outside it.",
+      "Each work package must be 100% complete before starting the next.",
+      "100% of risks must be avoided in the WBS."
+    ],
+    "answer": 1,
+    "explanation": "The WBS 100% Rule requires every child level to sum up to exactly 100% of the parent scope, preventing omissions and extra work."
+  },
+  {
+    "id": "q-orig-054",
+    "domain": "Process",
+    "topic": "RACI Matrix",
+    "stem": "In a RACI chart for a project deliverable, how many roles should normally be marked 'Accountable (A)' for a single task or deliverable?",
+    "options": [
+      "Zero",
+      "Exactly one",
+      "At least two",
+      "All team members"
+    ],
+    "answer": 1,
+    "explanation": "Exactly one person should hold final Accountability (A) per deliverable to prevent confusion and diffused ownership."
+  },
+  {
+    "id": "q-orig-055",
+    "domain": "Process",
+    "topic": "Minimum Viable Product (MVP)",
+    "stem": "Your startup wants to test whether small-business owners will adopt a new invoicing app before committing a full year of budget. What should you deliver FIRST?",
+    "options": [
+      "Every feature envisioned across a 24-month roadmap.",
+      "A Minimum Viable Product (MVP) with just enough core features to validate value with real users.",
+      "A 200-page specification document with no software.",
+      "A finalized global marketing campaign."
+    ],
+    "answer": 1,
+    "explanation": "An MVP maximizes validated learning early with minimal investment, reducing market and technical risk."
+  },
+  {
+    "id": "q-orig-056",
+    "domain": "Business",
+    "topic": "Regulatory Compliance",
+    "stem": "Two months before launching a healthcare portal, a new national data-privacy law takes effect requiring stricter patient-consent tracking. What should the project manager do FIRST?",
+    "options": [
+      "Launch as planned and comply in next year's maintenance release.",
+      "Assess the compliance gap with legal/compliance stakeholders, log required changes, and update the risk and change logs.",
+      "Ignore the law because the project charter predates it.",
+      "Cancel the project unilaterally."
+    ],
+    "answer": 1,
+    "explanation": "Legal and regulatory compliance is non-negotiable; evaluate the impact with subject-matter experts and process mandatory changes immediately."
+  },
+  {
+    "id": "q-orig-057",
+    "domain": "Business",
+    "topic": "Benefits Realization",
+    "stem": "A digital-billing project delivered on time and under budget, yet six months post-launch customer adoption is only 15% and support calls spiked. Which document defines metrics to track post-project value?",
+    "options": [
+      "Project schedule baseline",
+      "Benefits Management Plan",
+      "Issue log",
+      "Resource calendar"
+    ],
+    "answer": 1,
+    "explanation": "The Benefits Management Plan defines target benefits, owners, KPIs, and measurement timeframes to verify realized business value."
+  },
+  {
+    "id": "q-orig-058",
+    "domain": "Business",
+    "topic": "Business Value Selection",
+    "stem": "Your organization must choose between two competing initiatives: Project X (NPV = $120,000, payback = 3 years) and Project Y (NPV = $260,000, payback = 2 years). Purely on financial value, which should be prioritized?",
+    "options": [
+      "Project X because its NPV is smaller.",
+      "Project Y because it offers a higher Net Present Value and shorter payback period.",
+      "Neither — NPV cannot be used for project selection.",
+      "Whichever project finishes with more lines of code."
+    ],
+    "answer": 1,
+    "explanation": "Higher NPV represents greater net present financial value; combined with a shorter payback period, Project Y is financially superior."
+  },
+  {
+    "id": "q-orig-059",
+    "domain": "Business",
+    "topic": "Organizational Change Management",
+    "stem": "Your company is replacing a legacy CRM used by 400 sales reps for 12 years. Technical testing passed, but leadership worries reps will revert to spreadsheets. What reduces adoption resistance most?",
+    "options": [
+      "Turn off the legacy CRM overnight with no prior warning.",
+      "Execute a structured change-management plan with executive sponsorship, early champions, hands-on training, and feedback loops.",
+      "Send a single launch email linking to a 90-page PDF manual.",
+      "Threaten penalties for anyone mentioning the old CRM."
+    ],
+    "answer": 1,
+    "explanation": "People-centered change management—clear communication, champions, training, and reinforcement—drives sustained adoption."
+  },
+  {
+    "id": "q-orig-060",
+    "domain": "Business",
+    "topic": "External Business Environment",
+    "stem": "Midway through an electric-scooter hardware project, a major competitor launches a model at 30% lower price with swappable batteries. What should the project manager do FIRST?",
+    "options": [
+      "Ignore the competitor because external market shifts are outside project scope.",
+      "Evaluate the impact on the business case and product backlog with the sponsor and product owner to decide whether to pivot, adapt, or stop.",
+      "Cut quality testing by 30% immediately to match the competitor's price.",
+      "Ask the engineering team to work unpaid overtime."
+    ],
+    "answer": 1,
+    "explanation": "Project managers continually scan the external business environment and collaborate with sponsors to ensure the project still delivers strategic value."
+  }
+]
